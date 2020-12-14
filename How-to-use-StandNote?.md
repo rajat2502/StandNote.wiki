@@ -1,14 +1,13 @@
 # Instructions to use StandNote
 
-- Get the `.zip` file of the Chrome Extension from the **[README.md](https://github.com/rajat2502/StandNote/blob/master/README.md)** file.
-- Extract the `.zip` file using **Winrar**.
+- Download the folder of the Chrome Extension from this [link](https://drive.google.com/drive/folders/1nELLlARVxaTZiPIou4B6CW6hR-lI6zZo?usp=sharing).
 - Open **Google Chrome** and navigate to `chrome://extensions`.
 - Enable the developer mode:
 
 ![dev1](https://user-images.githubusercontent.com/42200276/102024161-48397780-3db6-11eb-8fe1-95f167e331b5.png)
 ![dev2](https://user-images.githubusercontent.com/42200276/102024162-496aa480-3db6-11eb-9005-5d37a1190a83.png)
 
-- Click on load unpacked and select the folder where you have extracted the `.zip` file. 
+- Click on load unpacked and select the folder where you have downloaded the `.zip` file. 
 
 <div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024204-9a7a9880-3db6-11eb-8f90-76d30a48e8dc.PNG"> </div>
 
