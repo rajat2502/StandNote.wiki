@@ -10,28 +10,42 @@
 
 - Click on load unpacked and select the folder where you have extracted the `.zip` file. 
 
-![select extension folder](https://user-images.githubusercontent.com/42200276/102024204-9a7a9880-3db6-11eb-8f90-76d30a48e8dc.PNG)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024204-9a7a9880-3db6-11eb-8f90-76d30a48e8dc.PNG"> </div>
+
+
+[comment]: < ![select extension folder](https://user-images.githubusercontent.com/42200276/102024204-9a7a9880-3db6-11eb-8f90-76d30a48e8dc.PNG) >
+
 
 - You can see the StandNote extension in the extensions dashboard. (The extension ID can be different from this one)
 
-![extesnion1](https://user-images.githubusercontent.com/42200276/102024203-98183e80-3db6-11eb-8b70-25f012345270.PNG)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024203-98183e80-3db6-11eb-8b70-25f012345270.PNG"> </div>
+
+[comment]: < ![extesnion1](https://user-images.githubusercontent.com/42200276/102024203-98183e80-3db6-11eb-8b70-25f012345270.PNG) >
 
 - Now, StandNote automatically opens up a new tab to ask for your microphone access. Grant it the access.
 
-![permission](https://user-images.githubusercontent.com/42200276/102024275-1d035800-3db7-11eb-8a58-f0c801b6103b.PNG)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024275-1d035800-3db7-11eb-8a58-f0c801b6103b.PNG"> </div>
+
+[comment]: <![permission](https://user-images.githubusercontent.com/42200276/102024275-1d035800-3db7-11eb-8a58-f0c801b6103b.PNG) >
 
 - You are now all set to generate meeting notes using StandNote.
 
-![all set](https://user-images.githubusercontent.com/42200276/102024274-1b399480-3db7-11eb-9f5e-530aae666b7b.PNG)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024274-1b399480-3db7-11eb-9f5e-530aae666b7b.PNG"> </div>
+
+[comment]: < ![all set](https://user-images.githubusercontent.com/42200276/102024274-1b399480-3db7-11eb-9f5e-530aae666b7b.PNG) >
 
 - 📌 Pin the Extension for easy usage.
 - Now, click on the extension it will ask you to login via Email or your Google Account. Login using any of them or click on `Create Now` if you don't have an account.
 
-![Screenshot from 2020-12-11 00-09-54](https://user-images.githubusercontent.com/42200276/102024388-bfbbd680-3db7-11eb-93a5-9285aae153e1.png)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024388-bfbbd680-3db7-11eb-93a5-9285aae153e1.png"> </div>
+
+[comment]: <![Screenshot from 2020-12-11 00-09-54](https://user-images.githubusercontent.com/42200276/102024388-bfbbd680-3db7-11eb-93a5-9285aae153e1.png) >
 
 - After login it will show you another screen that asks you to `Generate Meeting Notes`. Click on this button during a meeting to automatically generate meeting notes for this meeting.
 
-![image](https://user-images.githubusercontent.com/42200276/102024564-c434bf00-3db8-11eb-8b45-414f04b5e4d4.png)
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024564-c434bf00-3db8-11eb-8b45-414f04b5e4d4.png"> </div>
+
+[comment]: < ![image](https://user-images.githubusercontent.com/42200276/102024564-c434bf00-3db8-11eb-8b45-414f04b5e4d4.png) >
 
 - You should now see a 3s countdown and after that, you will have a minimalist tab to help you do the needful. 
 
@@ -41,7 +55,12 @@
 - You can also mute yourself while others can continue with the meeting. 
 - The tick button will end the processing of the meeting's speech and take you to the section where you can see your meeting notes converted to text. 
 
+
+<div align="center"> <img align="center" alt="standnote" src="https://user-images.githubusercontent.com/42200276/102024736-d19e7900-3db9-11eb-8c87-924b236abf19.png"> </div>
+
+ <!-- Do not display this image at the moment 
 <img align="center" src="https://user-images.githubusercontent.com/42200276/102024736-d19e7900-3db9-11eb-8c87-924b236abf19.png" height="300" />
+-->
 
 - You can edit the meeting's text and make it more clear, after that click on the `Generate Notes for the Meeting` button to submit the meeting's details. You should then see a page similar to this.
 
