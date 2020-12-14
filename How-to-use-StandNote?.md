@@ -1,7 +1,7 @@
 # Instructions to use StandNote
 
-- Get the `.zip` file of the Chrome Extension from the **README.md** file.
-- Extract the `.zip` fle using **Winrar**.
+- Get the `.zip` file of the Chrome Extension from the **[README.md](https://github.com/rajat2502/StandNote/blob/master/README.md)** file.
+- Extract the `.zip` file using **Winrar**.
 - Open **Google Chrome** and navigate to `chrome://extensions`.
 - Enable the developer mode:
 
@@ -29,11 +29,11 @@
 
 ![Screenshot from 2020-12-11 00-09-54](https://user-images.githubusercontent.com/42200276/102024388-bfbbd680-3db7-11eb-93a5-9285aae153e1.png)
 
-- After login it will show you another screen that ask you to `Generate Meeting Notes`. Click on this button during a meeting to automatically generate meeting notes for this meeting.
+- After login it will show you another screen that asks you to `Generate Meeting Notes`. Click on this button during a meeting to automatically generate meeting notes for this meeting.
 
 ![image](https://user-images.githubusercontent.com/42200276/102024564-c434bf00-3db8-11eb-8b45-414f04b5e4d4.png)
 
-- You should now see a 3s countdown and after that you will have a minimalist tab to help you to the needful. 
+- You should now see a 3s countdown and after that, you will have a minimalist tab to help you do the needful. 
 
 ![image](https://user-images.githubusercontent.com/42200276/102024608-1bd32a80-3db9-11eb-83c6-0aeb44dfb206.png)
 
@@ -57,9 +57,9 @@
 
 ![image](https://user-images.githubusercontent.com/42200276/102024950-e596aa80-3dba-11eb-9e1a-f931ddac3ac7.png)
 
-- This page contains many options to edit, delete, save and view the full text of the meeting. Now you can share these notes with your team via **Notion** Docs.
+- This page contains many options to edit, delete, save, and view the full text of the meeting. Now you can share these notes with your team via **Notion** Docs.
 - To submit your notion credentials visit the `integrations`(https://standnote.netlify.app/integrations) page. We will be adding integrations of more tools in the future.
-- Once you have added your notion credentials, visit the meeting page and click on `Push to Notion` button to send the notes to the specified notion doc.
+- Once you have added your notion credentials, visit the meeting page and click on the `Push to Notion` button to send the notes to the specified notion doc.
 
 That's it, you now know how to use **StandNote** on any online and offline meetings. 
 
